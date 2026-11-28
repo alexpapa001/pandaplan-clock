@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T07:51:55+08:00",
+  "updated_at": "2026-11-29T06:20:16+08:00",
   "timezone": "Asia/Hong_Kong",
   "months": {
     "2026-11": {
@@ -111,16 +111,16 @@
     },
     "2027-01": {
       "available": 106.0,
-      "scheduled": 89.31,
+      "scheduled": 93.31,
       "actual": 0.0,
       "overtimeDays": 0,
-      "inProgress": 19,
+      "inProgress": 20,
       "completed": 0,
       "overBudgetUnfinished": 0,
       "categories": {
         "插畫／設計": {
-          "total": 3,
-          "active": 3,
+          "total": 4,
+          "active": 4,
           "done": 0,
           "hours": 0.0
         },
@@ -216,7 +216,7 @@
       }
     },
     "2027-03": {
-      "available": 22.5,
+      "available": 25.0,
       "scheduled": 0.0,
       "actual": 0.0,
       "overtimeDays": 0,
